@@ -1,0 +1,213 @@
+2026-06-07 16:40:31 | INFO     | [startup] ==================================================
+2026-06-07 16:40:31 | INFO     | [startup] AI Assistant Started
+2026-06-07 16:40:31 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 16:40:33 | WARNING  | [vosk] Vosk model not found for en
+2026-06-07 16:40:33 | WARNING  | [vosk] Vosk model not found for fa
+2026-06-07 16:40:33 | INFO     | [audio] Using microphone: Microsoft Sound Mapper - Input
+2026-06-07 16:40:33 | INFO     | [audio] PyAudio stream started
+2026-06-07 16:42:05 | INFO     | [startup] ==================================================
+2026-06-07 16:42:05 | INFO     | [startup] AI Assistant Started
+2026-06-07 16:42:05 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 16:42:07 | INFO     | [vosk] Vosk model loaded for en
+2026-06-07 16:42:08 | INFO     | [vosk] Vosk model loaded for fa
+2026-06-07 16:42:08 | INFO     | [audio] Using microphone: Microsoft Sound Mapper - Input
+2026-06-07 16:42:08 | INFO     | [audio] PyAudio stream started
+2026-06-07 16:42:13 | INFO     | [input] Activation key pressed: shift_r
+2026-06-07 16:42:13 | INFO     | [audio] Started listening for voice command
+2026-06-07 16:42:15 | INFO     | [input] Activation key released: shift_r
+2026-06-07 16:42:15 | INFO     | [audio] Stopped listening
+2026-06-07 16:42:37 | INFO     | [input] Activation key pressed: shift_r
+2026-06-07 16:42:37 | INFO     | [audio] Started listening for voice command
+2026-06-07 16:42:39 | INFO     | [input] Activation key released: shift_r
+2026-06-07 16:42:39 | INFO     | [audio] Stopped listening
+2026-06-07 16:42:56 | INFO     | [input] Activation key pressed: shift_r
+2026-06-07 16:42:56 | INFO     | [audio] Started listening for voice command
+2026-06-07 16:42:58 | INFO     | [input] Activation key released: shift_r
+2026-06-07 16:42:58 | INFO     | [audio] Stopped listening
+2026-06-07 16:46:20 | INFO     | [startup] ==================================================
+2026-06-07 16:46:20 | INFO     | [startup] AI Assistant Started
+2026-06-07 16:46:20 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 16:46:21 | INFO     | [vosk] Vosk model loaded for en
+2026-06-07 16:46:21 | INFO     | [vosk] Vosk model loaded for fa
+2026-06-07 16:46:21 | INFO     | [audio] Using microphone index: 14
+2026-06-07 16:47:01 | INFO     | [startup] ==================================================
+2026-06-07 16:47:01 | INFO     | [startup] AI Assistant Started
+2026-06-07 16:47:01 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 16:47:02 | INFO     | [vosk] Vosk model loaded for en
+2026-06-07 16:47:03 | INFO     | [vosk] Vosk model loaded for fa
+2026-06-07 16:47:03 | INFO     | [audio] Using microphone index: 1
+2026-06-07 16:47:03 | INFO     | [audio] PyAudio stream started
+2026-06-07 16:47:08 | INFO     | [input] Activation key pressed: shift_r
+2026-06-07 16:47:08 | INFO     | [audio] Started listening for voice command
+2026-06-07 16:47:09 | INFO     | [input] Activation key released: shift_r
+2026-06-07 16:47:09 | INFO     | [audio] Stopped listening
+2026-06-07 16:47:25 | INFO     | [input] Activation key pressed: shift_r
+2026-06-07 16:47:25 | INFO     | [audio] Started listening for voice command
+2026-06-07 16:47:28 | INFO     | [input] Activation key released: shift_r
+2026-06-07 16:47:28 | INFO     | [audio] Stopped listening
+2026-06-07 16:59:16 | INFO     | [startup] ==================================================
+2026-06-07 16:59:16 | INFO     | [startup] AI Assistant Started
+2026-06-07 16:59:16 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 16:59:18 | INFO     | [vosk] Vosk model loaded for en
+2026-06-07 16:59:18 | INFO     | [vosk] Vosk model loaded for fa
+2026-06-07 17:09:03 | INFO     | [startup] ==================================================
+2026-06-07 17:09:03 | INFO     | [startup] AI Assistant Started
+2026-06-07 17:09:03 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 18:59:32 | INFO     | [startup] ==================================================
+2026-06-07 18:59:32 | INFO     | [startup] AI Assistant Started
+2026-06-07 18:59:32 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:07:04 | INFO     | [startup] ==================================================
+2026-06-07 19:07:04 | INFO     | [startup] AI Assistant Started
+2026-06-07 19:07:04 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:08:32 | INFO     | [startup] ==================================================
+2026-06-07 19:08:32 | INFO     | [startup] AI Assistant Started
+2026-06-07 19:08:32 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:10:02 | INFO     | [startup] ==================================================
+2026-06-07 19:10:02 | INFO     | [startup] AI Assistant Started
+2026-06-07 19:10:02 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:12:52 | INFO     | [startup] ==================================================
+2026-06-07 19:12:52 | INFO     | [startup] AI Assistant Started
+2026-06-07 19:12:52 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:15:23 | INFO     | [startup] ==================================================
+2026-06-07 19:15:23 | INFO     | [startup] AI Assistant Started
+2026-06-07 19:15:23 | INFO     | [startup] Log directory: D:\Codes\Python\Voice Assistance\logs
+2026-06-07 19:15:24 | INFO     | [voice] Starting microphone calibration
+2026-06-07 19:15:26 | INFO     | [voice] Calibration complete. Threshold: 16.802021430280607
+2026-06-07 19:15:26 | INFO     | [voice] VoiceListener initialized
+2026-06-07 19:15:34 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:16:21 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:16:31 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:16:35 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:16:35 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:17:21 | INFO     | [voice] Wake word enabled
+2026-06-07 19:17:21 | INFO     | [voice] Wake word disabled
+2026-06-07 19:17:22 | INFO     | [voice] Wake word enabled
+2026-06-07 19:17:27 | INFO     | [voice] Wake word disabled
+2026-06-07 19:17:30 | INFO     | [voice] Wake word enabled
+2026-06-07 19:17:31 | INFO     | [voice] Wake word disabled
+2026-06-07 19:18:33 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-07 19:20:08 | INFO     | [voice] Activation key pressed - starting recording
+2026-06-08 18:24:13 | INFO     | [ui] Main window ready
+2026-06-08 18:24:13 | INFO     | [input] Keyboard listener started
+2026-06-08 18:24:13 | INFO     | [startup] Assistant initialized
+2026-06-08 18:24:43 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 18:25:02 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 18:25:32 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 18:27:11 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 18:27:15 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 18:27:18 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-08 18:27:23 | INFO     | [music] Playing 054-TheVentures-WalkDontRun64 - Copy.mp3
+2026-06-08 18:27:26 | INFO     | [music] Playing 054-TheVentures-WalkDontRun64 - Copy.mp3
+2026-06-08 18:27:27 | INFO     | [music] Playing 054-TheVentures-WalkDontRun64 - Copy.mp3
+2026-06-08 18:27:31 | INFO     | [music] Playing 055-TheVentures-Sanghied.mp3
+2026-06-08 18:29:19 | INFO     | [music] Playing Tom Odell - Another Love (2).mp3
+2026-06-08 19:21:03 | INFO     | [music] Playing Epic Music instrumental- 06.mp3
+2026-06-08 19:21:05 | INFO     | [music] Playing Epic Music instrumental- 01.mp3
+2026-06-08 19:21:07 | INFO     | [music] Playing Epic Music instrumental- 01.mp3
+2026-06-08 19:21:08 | INFO     | [music] Playing From The Start - Laufey (320).mp3
+2026-06-08 19:21:11 | INFO     | [music] Playing Instrumental-hemasi-S12.mp3
+2026-06-08 19:21:19 | INFO     | [music] Playing pirate-of-caribbean - Copy.mp3
+2026-06-08 19:23:00 | INFO     | [music] Playing pirate-of-caribbean - Copy.mp3
+2026-06-08 19:25:09 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 19:38:53 | INFO     | [ui] Main window ready
+2026-06-08 19:38:53 | INFO     | [input] Keyboard listener started
+2026-06-08 19:38:53 | INFO     | [startup] Assistant initialized
+2026-06-08 19:39:07 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=768dbce076424bea84f253603fb0e66c')
+2026-06-08 19:39:46 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-08 19:39:58 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-08 19:40:45 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=402e137b8f724accab850f43f37debce')
+2026-06-08 19:40:55 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=2efa2a8b1dce463fbbf0929bdd7eb5de')
+2026-06-08 19:41:45 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=6da95c91ae304b3caa5f4a179f9098d8')
+2026-06-08 19:41:46 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=a442374f87fc4f9f8a7ab2bf4b0de7b5')
+2026-06-08 19:50:09 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-08 19:50:11 | INFO     | [music] Playing Tom Odell - Another Love (2).mp3
+2026-06-08 19:50:34 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=b3a9c4a0500342f7909116162a6269a0')
+2026-06-08 19:52:03 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=1ef71f58560e40c3a1d2d5dadb9e3a5d')
+2026-06-08 20:53:31 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=a2c8f09bb1f54b2398eb7ef75bb8cabb')
+2026-06-08 21:41:19 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=b268c88d36524c47ba1f085e7686c330')
+2026-06-08 21:42:18 | WARNING  | [tts] edge-tts failed: Cannot connect to host speech.platform.bing.com:443 ssl:<ssl.SSLContext object at 0x000001AE640D4F40> [getaddrinfo failed]
+2026-06-09 18:25:25 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:45:52 | INFO     | [ui] Main window ready
+2026-06-09 22:45:52 | INFO     | [input] Keyboard listener started
+2026-06-09 22:45:52 | INFO     | [startup] Assistant initialized
+2026-06-09 22:49:05 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:49:22 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:49:22 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:49:29 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:49:32 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-09 22:49:38 | INFO     | [music] Playing Tom Odell - Another Love (2).mp3
+2026-06-09 22:50:59 | INFO     | [ui] Main window ready
+2026-06-09 22:50:59 | INFO     | [input] Keyboard listener started
+2026-06-09 22:50:59 | INFO     | [startup] Assistant initialized
+2026-06-09 22:53:24 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=b04f79ae9c924fa1bd0d8dd9b2ec78ce')
+2026-06-11 02:19:46 | INFO     | [ui] Main window ready
+2026-06-11 02:19:46 | INFO     | [input] Keyboard listener started
+2026-06-11 02:19:46 | INFO     | [startup] Assistant initialized
+2026-06-11 02:19:53 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-11 02:21:00 | INFO     | [music] Playing Tom Odell - Another Love (2).mp3
+2026-06-11 02:21:28 | INFO     | [ui] Main window ready
+2026-06-11 02:21:28 | INFO     | [input] Keyboard listener started
+2026-06-11 02:21:28 | INFO     | [startup] Assistant initialized
+2026-06-11 18:04:26 | INFO     | [ui] Main window ready
+2026-06-11 18:04:26 | INFO     | [input] Keyboard listener started
+2026-06-11 18:04:26 | INFO     | [startup] Assistant initialized
+2026-06-11 18:06:17 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-11 18:06:28 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-11 18:06:32 | INFO     | [music] Playing 011-PaulMauriat-LoveIsBlue - Copy.mp3
+2026-06-11 18:06:36 | INFO     | [music] Playing 011-PaulMauriat-LoveIsBlue - Copy.mp3
+2026-06-11 18:06:40 | INFO     | [music] Playing 013-heyat-davam-edir.mp3
+2026-06-11 18:07:24 | INFO     | [ui] Main window ready
+2026-06-11 18:07:24 | INFO     | [input] Keyboard listener started
+2026-06-11 18:07:24 | INFO     | [startup] Assistant initialized
+2026-06-11 18:07:41 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=fce1f9a33edf4fc58aed52ef9c509992')
+2026-06-11 18:07:51 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=5a18f7677a4c4c75b20eac4f819ffab9')
+2026-06-11 18:09:17 | INFO     | [ui] Main window ready
+2026-06-11 18:09:17 | INFO     | [input] Keyboard listener started
+2026-06-11 18:09:17 | INFO     | [startup] Assistant initialized
+2026-06-11 18:09:42 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=7238a84871224dd8b2ef834ff8e4fb0a')
+2026-06-11 18:09:43 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=c5ac1803d730489db31b6ec6ec2e7b8f')
+2026-06-11 18:10:19 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=cb20d95b4ee84429a8ed0ce0fc1bec3a')
+2026-06-11 18:10:24 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=3fbf85e8247749bd9391a8d1776f33a6')
+2026-06-11 19:05:43 | INFO     | [ui] Main window ready
+2026-06-11 19:05:43 | INFO     | [input] Keyboard listener started
+2026-06-11 19:05:43 | INFO     | [startup] Assistant initialized
+2026-06-11 19:06:53 | INFO     | [ui] Main window ready
+2026-06-11 19:06:53 | INFO     | [input] Keyboard listener started
+2026-06-11 19:06:53 | INFO     | [startup] Assistant initialized
+2026-06-11 19:08:21 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-11 19:08:52 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-11 19:08:57 | INFO     | [music] Playing let me down (Women).mp3
+2026-06-11 19:41:10 | INFO     | [ui] Main window ready
+2026-06-11 19:41:10 | INFO     | [input] Keyboard listener started
+2026-06-11 19:41:10 | INFO     | [startup] Assistant initialized
+2026-06-11 19:41:49 | INFO     | [music] Playing 011-PaulMauriat-LoveIsBlue - Copy.mp3
+2026-06-11 19:41:56 | INFO     | [music] Playing 013-heyat-davam-edir.mp3
+2026-06-12 18:39:22 | INFO     | [ui] Main window ready
+2026-06-12 18:39:22 | INFO     | [input] Keyboard listener started
+2026-06-12 18:39:22 | INFO     | [startup] Assistant initialized
+2026-06-12 18:55:38 | INFO     | [ui] Main window ready
+2026-06-12 18:55:38 | INFO     | [input] Keyboard listener started
+2026-06-12 18:55:38 | INFO     | [startup] Assistant initialized
+2026-06-12 18:57:13 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-12 18:57:15 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-12 18:57:17 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-12 18:57:36 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-12 18:57:36 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3
+2026-06-12 18:57:38 | INFO     | [music] Playing Bikalam - Ekhrajiha - 128 - musicsweb.ir.mp3
+2026-06-12 18:57:44 | INFO     | [music] Playing Epic Music instrumental- 01.mp3
+2026-06-12 18:57:46 | INFO     | [music] Playing Epic Music instrumental- 01.mp3
+2026-06-12 18:57:47 | INFO     | [music] Playing Epic Music instrumental- 06.mp3
+2026-06-12 19:03:23 | INFO     | [ui] Main window ready
+2026-06-12 19:03:23 | INFO     | [input] Keyboard listener started
+2026-06-12 19:03:23 | INFO     | [startup] Assistant initialized
+2026-06-12 19:18:34 | INFO     | [ui] Main window ready
+2026-06-12 19:18:34 | INFO     | [input] Keyboard listener started
+2026-06-12 19:18:34 | INFO     | [startup] Assistant initialized
+2026-06-12 19:28:39 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=545e5f67932a4ebf9b0b3c36f147d332')
+2026-06-12 19:28:58 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=40f7523ae34147dcb5c63bf15e4b5d75')
+2026-06-12 19:33:06 | WARNING  | [tts] edge-tts failed: 403, message='Invalid response status', url=URL('wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=c8347a910e87478a86dd34528d999cd1')
+2026-06-21 18:15:22 | INFO     | [ui] Main window ready
+2026-06-21 18:15:22 | INFO     | [input] Keyboard listener started
+2026-06-21 18:15:22 | INFO     | [startup] Assistant initialized
+2026-06-21 18:16:20 | INFO     | [music] Playing 002-Zamfir-EinsamerHirte.mp3
+2026-06-21 18:16:26 | INFO     | [music] Playing 003-PaulMauriat-Isadora.mp3

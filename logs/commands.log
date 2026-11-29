@@ -1,0 +1,101 @@
+2026-06-08 17:39:46 | INFO     | SUCCESS | help | Try: open chrome, close notepad, screenshot, search python, timer 5 minutes, play music, next music, pause music, battery, system status, lock system, type hello, press enter.
+2026-06-08 17:40:10 | INFO     | SUCCESS | help | Try: open chrome, close notepad, screenshot, search python, timer 5 minutes, play music, next music, pause music, battery, system status, lock system, type hello, press enter.
+2026-06-08 18:24:27 | INFO     | SUCCESS | take a screenshot | Screenshot saved: screenshots\screenshot_2026-06-08_18-24-27.png
+2026-06-08 18:24:43 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:02 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:32 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:39 | INFO     | SUCCESS | system status | CPU 35 percent. RAM 86 percent.
+2026-06-08 18:25:51 | INFO     | SUCCESS | help | Try: open chrome, close notepad, screenshot, search python, timer 5 minutes, play music, next music, pause music, battery, system status, lock system, type hello, press enter.
+2026-06-08 18:26:08 | INFO     | FAILED | take a photo | I did not understand: take a photo
+2026-06-08 18:26:24 | INFO     | FAILED | the picture | I did not understand: the picture
+2026-06-08 18:26:39 | INFO     | FAILED | like system | I did not understand: like system
+2026-06-08 18:26:52 | INFO     | SUCCESS | lock system | System locked.
+2026-06-08 18:30:34 | INFO     | SUCCESS | lock system | System locked.
+2026-06-08 18:30:39 | INFO     | SUCCESS | battery | Battery is 100 percent and charging.
+2026-06-08 18:30:48 | INFO     | SUCCESS | system status | CPU 26 percent. RAM 84 percent.
+2026-06-08 18:30:52 | INFO     | SUCCESS | search openai | Searching for openai.
+2026-06-08 18:31:11 | INFO     | SUCCESS | search google dot com | Searching for google dot com.
+2026-06-08 18:31:30 | INFO     | SUCCESS | search a beautiful car blue | Searching for a beautiful car blue.
+2026-06-08 18:50:47 | INFO     | SUCCESS | press enter | Pressed enter.
+2026-06-08 18:50:52 | INFO     | SUCCESS | press enter | Pressed enter.
+2026-06-08 18:50:55 | INFO     | SUCCESS | press enter | Pressed enter.
+2026-06-08 18:51:17 | INFO     | FAILED | a se sont | I did not understand: a se sont
+2026-06-08 18:51:30 | INFO     | FAILED | hey as he sat | I did not understand: hey as he sat
+2026-06-08 18:52:13 | INFO     | SUCCESS | open koran | Opening koran.
+2026-06-08 18:52:29 | INFO     | SUCCESS | open chrome now | Opening chrome now.
+2026-06-08 18:56:56 | INFO     | FAILED | close for launcher | I could not find for launcher.
+2026-06-08 18:57:14 | INFO     | FAILED | close oprah g ekes | I could not find oprah g ekes.
+2026-06-08 18:58:26 | INFO     | SUCCESS | search for on voice as concerns | Searching for for on voice as concerns.
+2026-06-08 18:58:41 | INFO     | SUCCESS | search a restaurant | Searching for a restaurant.
+2026-06-08 19:25:06 | INFO     | SUCCESS | help | Try: open chrome, open vmware, screenshot, take photo, search python, ask AI question explain quantum computing, timer 5 minutes, play music, next music, pause music, battery, system status, lock system, type hello.
+2026-06-08 19:25:08 | INFO     | SUCCESS | system status | CPU 82 percent. RAM 84 percent. CPU temperature unavailable. GPU temperature unavailable.
+2026-06-08 19:25:08 | INFO     | SUCCESS | screenshot | Screenshot saved: C:\Users\Arman\Documents\Astra Voice Console\Screenshots\screenshot_2026-06-08_19-25-08.png
+2026-06-08 19:25:09 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-08 19:39:05 | INFO     | FAILED | take | I did not understand: take
+2026-06-08 19:39:17 | INFO     | SUCCESS | take photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-08_19-39-15.jpg
+2026-06-08 19:39:26 | INFO     | SUCCESS | take picture | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-08_19-39-25.jpg
+2026-06-08 19:39:32 | INFO     | SUCCESS | take a screenshot | Screenshot saved: C:\Users\Arman\Documents\Astra Voice Console\Screenshots\screenshot_2026-06-08_19-39-31.png
+2026-06-08 19:39:46 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-08 19:39:58 | INFO     | SUCCESS | next music | Playing 003-PaulMauriat-Isadora
+2026-06-08 19:40:44 | INFO     | SUCCESS | timer 1 minute | Timer set for 1 minute.
+2026-06-08 19:41:14 | INFO     | SUCCESS | stop music | Music stopped.
+2026-06-08 19:41:25 | INFO     | SUCCESS | take a photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-08_19-41-24.jpg
+2026-06-08 19:41:46 | INFO     | FAILED | ask you how to make a spaghett | I did not understand: ask you how to make a spaghett
+2026-06-08 19:42:03 | INFO     | SUCCESS | ask AI how to make a spaghetti | Question sent to ChatGPT.
+2026-06-08 19:50:32 | INFO     | SUCCESS | system status | CPU 35 percent. RAM 84 percent. CPU temperature unavailable. GPU temperature unavailable.
+2026-06-08 19:52:02 | INFO     | FAILED | music | I did not understand: music
+2026-06-08 19:52:16 | INFO     | SUCCESS | stop music | Music stopped.
+2026-06-08 20:53:30 | INFO     | SUCCESS | system status | CPU 16 percent. RAM 64 percent. CPU temperature unavailable. GPU temperature unavailable.
+2026-06-08 21:32:47 | INFO     | SUCCESS | ask AI question explain this project architecture | Question sent to ChatGPT.
+2026-06-08 21:33:06 | INFO     | SUCCESS | press enter | Pressed enter.
+2026-06-08 22:19:40 | INFO     | SUCCESS | take photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-08_22-19-39.jpg
+2026-06-09 18:25:25 | INFO     | SUCCESS | help | Try: open chrome, open vmware, screenshot, take photo, search python, ask AI question explain quantum computing, timer 5 minutes, play music, next music, pause music, start screen recording, pause screen recording, stop screen recording, battery, system status, lock system, type hello.
+2026-06-09 18:25:25 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-09 18:27:00 | INFO     | SUCCESS | help | Try: open chrome, open vmware, screenshot, take photo, search python, ask AI question explain quantum computing, timer 5 minutes, play music, next music, pause music, start screen recording, pause screen recording, stop screen recording, battery, system status, lock system, type hello.
+2026-06-09 22:51:14 | INFO     | SUCCESS | help | Try: open chrome, open vmware, screenshot, take photo, search python, ask AI question explain quantum computing, timer 5 minutes, play music, next music, pause music, start screen recording, pause screen recording, stop screen recording, battery, system status, lock system, type hello.
+2026-06-09 22:52:02 | INFO     | SUCCESS | start the screen recording | Recording started: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-09_22-52-02.mp4
+2026-06-09 23:12:32 | INFO     | FAILED | start screen recording | Screen recording is already running.
+2026-06-09 23:12:49 | INFO     | SUCCESS | stop screen recording | Recording saved: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-09_22-52-02.mp4
+2026-06-09 23:48:24 | INFO     | SUCCESS | screenshot | Screenshot saved: C:\Users\Arman\Documents\Astra Voice Console\Screenshots\screenshot_2026-06-09_23-48-24.png
+2026-06-09 23:48:30 | INFO     | SUCCESS | take photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-09_23-48-28.jpg
+2026-06-11 02:19:53 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-11 18:04:43 | INFO     | SUCCESS | take photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-11_18-04-42.jpg
+2026-06-11 18:06:17 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-11 18:07:37 | INFO     | SUCCESS | open oper | Opening oper.
+2026-06-11 18:07:49 | INFO     | SUCCESS | open Opera | Opening opera.
+2026-06-11 18:08:09 | INFO     | SUCCESS | photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-11_18-08-08.jpg
+2026-06-11 18:09:32 | INFO     | SUCCESS | battery | Battery is 100 percent and charging.
+2026-06-11 18:09:39 | INFO     | SUCCESS | system status | CPU 1 percent. RAM 75 percent. CPU temperature unavailable. GPU temperature 62 Celsius.
+2026-06-11 18:09:41 | INFO     | SUCCESS | system status | CPU 2 percent. RAM 75 percent. CPU temperature unavailable. GPU temperature 63 Celsius.
+2026-06-11 18:10:15 | INFO     | FAILED | ask Google | I did not understand: ask Google
+2026-06-11 18:10:22 | INFO     | FAILED | ask AI | I did not understand: ask AI
+2026-06-11 18:10:44 | INFO     | SUCCESS | ask AI question explain this project architecture | Question sent to ChatGPT.
+2026-06-11 19:08:21 | INFO     | SUCCESS | play music | Playing 002-Zamfir-EinsamerHirte
+2026-06-11 19:39:06 | INFO     | SUCCESS | ask ai hello | Asking AI...
+2026-06-11 19:39:06 | INFO     | SUCCESS | silent mode | Silent mode enabled.
+2026-06-11 19:39:06 | INFO     | SUCCESS | learn my browser => open chrome | Learned: my browser => open chrome
+2026-06-11 19:41:34 | INFO     | SUCCESS | ask ai Hello | Asking AI...
+2026-06-11 19:43:16 | INFO     | FAILED | serach bardia lavasani | I do not know this command yet. Teach me with: learn serach bardia lavasani => open chrome
+2026-06-11 19:43:38 | INFO     | SUCCESS | search openai | Searching for openai.
+2026-06-12 19:03:27 | INFO     | SUCCESS | ask ai Hello | Asking AI...
+2026-06-12 19:18:42 | INFO     | SUCCESS | ask ai سلام خودتو معرفی کن | Asking AI...
+2026-06-12 19:19:36 | INFO     | SUCCESS | ask ai میشه یه اسکریپت ساده پایتون برام بنویسی بعد مراحل درست کردن اسپاگتی رو لیست کنی برام بعدش یه جدول بکش از نوشیدنی های مختلف سرد و گرم و مزایا و معایب هر کدوم | Asking AI...
+2026-06-12 19:21:27 | INFO     | SUCCESS | ask ai یه بار دیگه جدوله رو بهم بده | Asking AI...
+2026-06-12 19:28:37 | INFO     | SUCCESS | battery | Battery is 82 percent and charging.
+2026-06-12 19:28:48 | INFO     | SUCCESS | lock system | System locked.
+2026-06-12 19:28:56 | INFO     | SUCCESS | system status | CPU 0 percent. RAM 70 percent. CPU temperature unavailable. GPU temperature 61 Celsius.
+2026-06-12 19:30:14 | INFO     | SUCCESS | take a photo | Photo saved: C:\Users\Arman\Documents\Astra Voice Console\Photos\photo_2026-06-12_19-30-13.jpg
+2026-06-12 19:31:14 | INFO     | SUCCESS | start screen recording | Recording started: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-12_19-31-13.mp4
+2026-06-12 19:31:41 | INFO     | SUCCESS | pause screen recording | Recording paused.
+2026-06-12 19:31:49 | INFO     | SUCCESS | resume screen recording | Recording resumed.
+2026-06-12 19:31:52 | INFO     | SUCCESS | stop screen recording | Recording saved: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-12_19-31-13.mp4
+2026-06-12 19:35:10 | INFO     | SUCCESS | start screen recording | Recording started: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-12_19-35-10.mp4
+2026-06-12 19:35:20 | INFO     | SUCCESS | pause screen recording | Recording paused.
+2026-06-12 19:35:26 | INFO     | SUCCESS | resume screen recording | Recording resumed.
+2026-06-12 19:35:30 | INFO     | SUCCESS | stop screen recording | Recording saved: C:\Users\Arman\Documents\Astra Voice Console\Recordings\screen_recording_2026-06-12_19-35-10.mp4
+2026-06-12 19:38:06 | INFO     | FAILED | write hello armor | I do not know this command yet. Teach me with: learn write hello armor => open chrome
+2026-06-12 19:38:14 | INFO     | FAILED | repeat hello armour | I do not know this command yet. Teach me with: learn repeat hello armour => open chrome
+2026-06-12 19:53:51 | INFO     | SUCCESS | ask AI question summarize this voice assistant project | Asking AI...
+2026-06-21 18:15:34 | INFO     | SUCCESS | ask ai سلام حالت چطوره | Asking AI...
+2026-06-21 18:15:45 | INFO     | SUCCESS | ask ai خودتو معرفی کن | Asking AI...
+2026-06-28 17:09:33 | INFO     | SUCCESS | ask ai hello | Asking AI...

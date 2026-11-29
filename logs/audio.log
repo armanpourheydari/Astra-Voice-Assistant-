@@ -1,0 +1,266 @@
+2026-06-08 18:23:41 | INFO     | microphone_ready | index=None
+2026-06-08 18:23:45 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-08 18:23:47 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-08 18:27:56 | INFO     | recognition_empty | 
+2026-06-08 18:28:37 | INFO     | recognition_empty | 
+2026-06-08 18:29:10 | INFO     | recognition_empty | 
+2026-06-08 18:29:23 | INFO     | recognition_empty | 
+2026-06-08 18:53:12 | INFO     | recognition_empty | 
+2026-06-08 18:53:27 | INFO     | recognition_empty | 
+2026-06-08 18:53:40 | INFO     | recognition_empty | 
+2026-06-08 18:54:13 | INFO     | recognition_empty | 
+2026-06-08 18:54:56 | INFO     | recognition_empty | 
+2026-06-08 18:55:28 | INFO     | recognition_empty | 
+2026-06-08 18:56:02 | INFO     | recognition_empty | 
+2026-06-08 18:56:19 | INFO     | recognition_empty | 
+2026-06-08 18:56:36 | INFO     | recognition_empty | 
+2026-06-08 18:57:30 | INFO     | recognition_empty | 
+2026-06-08 18:57:44 | INFO     | recognition_empty | 
+2026-06-08 18:57:59 | INFO     | recognition_empty | 
+2026-06-08 19:10:54 | INFO     | recognition_empty | 
+2026-06-08 19:11:28 | INFO     | recognition_empty | 
+2026-06-08 19:12:07 | INFO     | recognition_empty | 
+2026-06-08 19:12:22 | INFO     | recognition_empty | 
+2026-06-08 19:12:40 | INFO     | recognition_empty | 
+2026-06-08 19:13:35 | INFO     | recognition_empty | 
+2026-06-08 19:16:33 | INFO     | recognition_empty | 
+2026-06-08 19:38:50 | INFO     | microphone_ready | index=None
+2026-06-08 19:38:51 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-08 19:38:52 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-08 19:39:10 | INFO     | listen_timeout | 
+2026-06-08 19:43:09 | INFO     | recognition_empty | 
+2026-06-08 19:43:17 | INFO     | recognition_empty | 
+2026-06-08 19:43:32 | INFO     | recognition_empty | 
+2026-06-08 19:44:09 | INFO     | recognition_empty | 
+2026-06-08 19:47:15 | INFO     | recognition_empty | 
+2026-06-08 20:07:08 | INFO     | recognition_empty | 
+2026-06-08 20:07:18 | INFO     | recognition_empty | 
+2026-06-08 20:20:31 | INFO     | recognition_empty | 
+2026-06-08 20:36:48 | INFO     | recognition_empty | 
+2026-06-08 20:37:14 | INFO     | recognition_empty | 
+2026-06-08 20:38:02 | INFO     | recognition_empty | 
+2026-06-08 20:52:54 | INFO     | recognition_empty | 
+2026-06-08 20:53:54 | INFO     | recognition_empty | 
+2026-06-08 20:54:54 | INFO     | recognition_empty | 
+2026-06-08 20:56:18 | INFO     | recognition_empty | 
+2026-06-08 20:57:59 | INFO     | recognition_empty | 
+2026-06-08 21:00:09 | INFO     | recognition_empty | 
+2026-06-08 21:01:08 | INFO     | recognition_empty | 
+2026-06-08 21:02:13 | INFO     | recognition_empty | 
+2026-06-08 21:03:11 | INFO     | recognition_empty | 
+2026-06-08 21:21:57 | INFO     | recognition_empty | 
+2026-06-08 21:23:01 | INFO     | recognition_empty | 
+2026-06-08 21:25:26 | INFO     | recognition_empty | 
+2026-06-08 21:29:03 | INFO     | recognition_empty | 
+2026-06-08 21:30:43 | INFO     | recognition_empty | 
+2026-06-08 21:36:50 | INFO     | recognition_empty | 
+2026-06-08 21:37:20 | INFO     | recognition_empty | 
+2026-06-08 21:38:07 | INFO     | recognition_empty | 
+2026-06-08 21:38:31 | INFO     | recognition_empty | 
+2026-06-08 21:40:18 | INFO     | recognition_empty | 
+2026-06-08 21:44:27 | INFO     | recognition_empty | 
+2026-06-08 21:45:40 | INFO     | recognition_empty | 
+2026-06-08 21:47:10 | INFO     | recognition_empty | 
+2026-06-08 21:47:43 | INFO     | recognition_empty | 
+2026-06-08 21:49:56 | INFO     | recognition_empty | 
+2026-06-08 21:52:02 | INFO     | recognition_empty | 
+2026-06-08 21:54:48 | INFO     | recognition_empty | 
+2026-06-08 21:55:51 | INFO     | recognition_empty | 
+2026-06-08 21:57:39 | INFO     | recognition_empty | 
+2026-06-08 22:02:14 | INFO     | recognition_empty | 
+2026-06-08 22:04:42 | INFO     | recognition_empty | 
+2026-06-08 22:08:36 | INFO     | recognition_empty | 
+2026-06-08 22:09:35 | INFO     | recognition_empty | 
+2026-06-08 22:27:10 | INFO     | recognition_empty | 
+2026-06-08 22:29:55 | INFO     | recognition_empty | 
+2026-06-08 22:40:28 | INFO     | recognition_empty | 
+2026-06-08 22:41:19 | INFO     | recognition_empty | 
+2026-06-08 22:43:51 | INFO     | recognition_empty | 
+2026-06-08 22:52:59 | INFO     | recognition_empty | 
+2026-06-08 22:59:48 | INFO     | recognition_empty | 
+2026-06-08 23:03:26 | INFO     | recognition_empty | 
+2026-06-08 23:04:20 | INFO     | recognition_empty | 
+2026-06-08 23:05:15 | INFO     | recognition_empty | 
+2026-06-08 23:06:12 | INFO     | recognition_empty | 
+2026-06-08 23:07:05 | INFO     | recognition_empty | 
+2026-06-08 23:08:02 | INFO     | recognition_empty | 
+2026-06-08 23:16:31 | INFO     | recognition_empty | 
+2026-06-08 23:17:33 | INFO     | recognition_empty | 
+2026-06-08 23:20:39 | INFO     | recognition_empty | 
+2026-06-08 23:22:11 | INFO     | recognition_empty | 
+2026-06-09 22:45:45 | INFO     | microphone_ready | index=None
+2026-06-09 22:45:47 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-09 22:45:48 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-09 22:50:57 | INFO     | microphone_ready | index=None
+2026-06-09 22:50:58 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-09 22:50:58 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-09 22:51:15 | INFO     | listen_timeout | 
+2026-06-09 22:52:54 | INFO     | recognition_empty | 
+2026-06-09 22:53:50 | INFO     | recognition_empty | 
+2026-06-09 22:54:58 | INFO     | recognition_empty | 
+2026-06-09 22:58:15 | INFO     | recognition_empty | 
+2026-06-09 23:01:11 | INFO     | recognition_empty | 
+2026-06-09 23:15:27 | INFO     | recognition_empty | 
+2026-06-09 23:17:09 | INFO     | recognition_empty | 
+2026-06-09 23:22:52 | INFO     | recognition_empty | 
+2026-06-09 23:49:37 | INFO     | recognition_empty | 
+2026-06-09 23:55:02 | INFO     | recognition_empty | 
+2026-06-10 00:21:02 | INFO     | recognition_empty | 
+2026-06-11 02:19:37 | INFO     | microphone_ready | index=None
+2026-06-11 02:19:39 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 02:19:40 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 02:20:19 | INFO     | listen_timeout | 
+2026-06-11 02:21:24 | INFO     | microphone_ready | index=None
+2026-06-11 02:21:25 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 02:21:25 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 02:22:12 | INFO     | listen_timeout | 
+2026-06-11 02:23:11 | INFO     | recognition_empty | 
+2026-06-11 02:26:59 | INFO     | recognition_empty | 
+2026-06-11 02:27:37 | INFO     | recognition_empty | 
+2026-06-11 02:29:21 | INFO     | recognition_empty | 
+2026-06-11 02:32:02 | INFO     | recognition_empty | 
+2026-06-11 02:32:27 | INFO     | recognition_empty | 
+2026-06-11 02:32:44 | INFO     | recognition_empty | 
+2026-06-11 02:33:30 | INFO     | recognition_empty | 
+2026-06-11 02:33:38 | INFO     | recognition_empty | 
+2026-06-11 02:33:48 | INFO     | recognition_empty | 
+2026-06-11 02:34:04 | INFO     | recognition_empty | 
+2026-06-11 02:34:20 | INFO     | recognition_empty | 
+2026-06-11 02:34:42 | INFO     | recognition_empty | 
+2026-06-11 02:34:56 | INFO     | recognition_empty | 
+2026-06-11 02:35:04 | INFO     | recognition_empty | 
+2026-06-11 02:35:14 | INFO     | recognition_empty | 
+2026-06-11 02:36:01 | INFO     | recognition_empty | 
+2026-06-11 02:36:18 | INFO     | recognition_empty | 
+2026-06-11 02:38:00 | INFO     | recognition_empty | 
+2026-06-11 02:41:40 | INFO     | recognition_empty | 
+2026-06-11 02:41:50 | INFO     | recognition_empty | 
+2026-06-11 02:42:10 | INFO     | recognition_empty | 
+2026-06-11 02:42:26 | INFO     | recognition_empty | 
+2026-06-11 02:43:19 | INFO     | recognition_empty | 
+2026-06-11 02:43:45 | INFO     | recognition_empty | 
+2026-06-11 02:43:58 | INFO     | recognition_empty | 
+2026-06-11 02:45:09 | INFO     | recognition_empty | 
+2026-06-11 02:45:32 | INFO     | recognition_empty | 
+2026-06-11 02:45:46 | INFO     | recognition_empty | 
+2026-06-11 02:46:00 | INFO     | recognition_empty | 
+2026-06-11 02:46:10 | INFO     | recognition_empty | 
+2026-06-11 02:46:28 | INFO     | recognition_empty | 
+2026-06-11 02:47:45 | INFO     | recognition_empty | 
+2026-06-11 02:48:32 | INFO     | recognition_empty | 
+2026-06-11 02:51:15 | INFO     | recognition_empty | 
+2026-06-11 02:51:22 | INFO     | recognition_empty | 
+2026-06-11 02:51:38 | INFO     | recognition_empty | 
+2026-06-11 18:04:22 | INFO     | microphone_ready | index=None
+2026-06-11 18:04:23 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 18:04:24 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 18:07:22 | INFO     | microphone_ready | index=None
+2026-06-11 18:07:22 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 18:07:23 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 18:09:15 | INFO     | microphone_ready | index=None
+2026-06-11 18:09:16 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 18:09:16 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 18:10:32 | INFO     | recognition_empty | 
+2026-06-11 18:13:39 | INFO     | recognition_empty | 
+2026-06-11 18:55:44 | INFO     | recognition_empty | 
+2026-06-11 19:05:40 | INFO     | microphone_ready | index=None
+2026-06-11 19:05:40 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 19:05:41 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 19:06:50 | INFO     | microphone_ready | index=None
+2026-06-11 19:06:51 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 19:06:52 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 19:07:50 | INFO     | recognition_empty | 
+2026-06-11 19:08:41 | INFO     | recognition_empty | 
+2026-06-11 19:41:08 | INFO     | microphone_ready | index=None
+2026-06-11 19:41:08 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-11 19:41:09 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-11 19:41:35 | INFO     | listen_timeout | 
+2026-06-12 18:39:13 | INFO     | microphone_ready | index=None
+2026-06-12 18:39:16 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-12 18:39:18 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-12 18:41:03 | INFO     | recognition_empty | 
+2026-06-12 18:41:08 | INFO     | recognition_empty | 
+2026-06-12 18:41:23 | INFO     | recognition_empty | 
+2026-06-12 18:45:25 | INFO     | recognition_empty | 
+2026-06-12 18:48:54 | INFO     | recognition_empty | 
+2026-06-12 18:49:00 | INFO     | recognition_empty | 
+2026-06-12 18:49:30 | INFO     | recognition_empty | 
+2026-06-12 18:50:31 | INFO     | recognition_empty | 
+2026-06-12 18:51:22 | INFO     | recognition_empty | 
+2026-06-12 18:51:39 | INFO     | recognition_empty | 
+2026-06-12 18:51:58 | INFO     | recognition_empty | 
+2026-06-12 18:52:06 | INFO     | recognition_empty | 
+2026-06-12 18:53:32 | INFO     | recognition_empty | 
+2026-06-12 18:53:44 | INFO     | recognition_empty | 
+2026-06-12 18:55:15 | INFO     | recognition_empty | 
+2026-06-12 18:55:23 | INFO     | recognition_empty | 
+2026-06-12 18:55:35 | INFO     | microphone_ready | index=None
+2026-06-12 18:55:36 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-12 18:55:36 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-12 18:55:57 | INFO     | recognition_empty | 
+2026-06-12 18:56:14 | INFO     | recognition_empty | 
+2026-06-12 18:56:55 | INFO     | listen_timeout | 
+2026-06-12 18:58:26 | INFO     | recognition_empty | 
+2026-06-12 19:02:42 | INFO     | recognition_empty | 
+2026-06-12 19:03:22 | INFO     | microphone_ready | index=None
+2026-06-12 19:03:22 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-12 19:03:22 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-12 19:04:51 | INFO     | recognition_empty | 
+2026-06-12 19:05:09 | INFO     | recognition_empty | 
+2026-06-12 19:06:59 | INFO     | recognition_empty | 
+2026-06-12 19:07:33 | INFO     | recognition_empty | 
+2026-06-12 19:09:11 | INFO     | recognition_empty | 
+2026-06-12 19:09:18 | INFO     | recognition_empty | 
+2026-06-12 19:10:06 | INFO     | recognition_empty | 
+2026-06-12 19:15:28 | INFO     | recognition_empty | 
+2026-06-12 19:16:34 | INFO     | recognition_empty | 
+2026-06-12 19:18:33 | INFO     | microphone_ready | index=None
+2026-06-12 19:18:33 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-12 19:18:34 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-12 19:18:46 | INFO     | recognition_empty | 
+2026-06-12 19:22:16 | INFO     | recognition_empty | 
+2026-06-12 19:22:33 | INFO     | recognition_empty | 
+2026-06-12 19:23:37 | INFO     | recognition_empty | 
+2026-06-12 19:24:06 | INFO     | recognition_empty | 
+2026-06-12 19:24:53 | INFO     | recognition_empty | 
+2026-06-12 19:25:04 | INFO     | recognition_empty | 
+2026-06-12 19:25:52 | INFO     | recognition_empty | 
+2026-06-12 19:26:08 | INFO     | recognition_empty | 
+2026-06-12 19:26:25 | INFO     | recognition_empty | 
+2026-06-12 19:27:43 | INFO     | recognition_empty | 
+2026-06-12 19:27:49 | INFO     | recognition_empty | 
+2026-06-12 19:28:14 | INFO     | recognition_empty | 
+2026-06-12 19:28:24 | INFO     | recognition_empty | 
+2026-06-12 19:28:35 | INFO     | recognition_empty | 
+2026-06-12 19:29:33 | INFO     | recognition_empty | 
+2026-06-12 19:29:44 | INFO     | recognition_empty | 
+2026-06-12 19:29:50 | INFO     | recognition_empty | 
+2026-06-12 19:30:33 | INFO     | recognition_empty | 
+2026-06-12 19:33:19 | INFO     | recognition_empty | 
+2026-06-12 19:34:35 | INFO     | recognition_empty | 
+2026-06-12 19:36:32 | INFO     | recognition_empty | 
+2026-06-12 19:37:26 | INFO     | recognition_empty | 
+2026-06-12 19:37:43 | INFO     | recognition_empty | 
+2026-06-12 19:37:52 | INFO     | recognition_empty | 
+2026-06-12 19:38:36 | INFO     | recognition_empty | 
+2026-06-12 19:38:46 | INFO     | recognition_empty | 
+2026-06-12 19:38:56 | INFO     | recognition_empty | 
+2026-06-12 19:41:38 | INFO     | recognition_empty | 
+2026-06-12 19:51:36 | INFO     | recognition_empty | 
+2026-06-12 19:55:01 | INFO     | recognition_empty | 
+2026-06-12 20:08:05 | INFO     | recognition_empty | 
+2026-06-12 20:08:56 | INFO     | recognition_empty | 
+2026-06-12 20:11:54 | INFO     | recognition_empty | 
+2026-06-12 20:34:17 | INFO     | recognition_empty | 
+2026-06-12 22:44:03 | INFO     | recognition_empty | 
+2026-06-12 22:45:28 | INFO     | recognition_empty | 
+2026-06-12 22:46:24 | INFO     | recognition_empty | 
+2026-06-12 23:17:35 | INFO     | recognition_empty | 
+2026-06-13 00:05:01 | INFO     | recognition_empty | 
+2026-06-13 00:10:02 | INFO     | recognition_empty | 
+2026-06-13 00:13:32 | INFO     | recognition_empty | 
+2026-06-13 00:18:36 | INFO     | recognition_empty | 
+2026-06-21 18:15:18 | INFO     | microphone_ready | index=None
+2026-06-21 18:15:20 | INFO     | vosk_model_loaded | en:data\vosk_models\vosk-model-small-en-us-0.15
+2026-06-21 18:15:21 | INFO     | vosk_model_loaded | fa:data\vosk_models\vosk-model-small-fa-0.4
+2026-06-21 18:15:36 | INFO     | listen_timeout | 

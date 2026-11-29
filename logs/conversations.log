@@ -1,0 +1,105 @@
+2026-06-07 16:42:15 | 🎙️ INPUT [vosk][en]: i was was was was all was all up was polar ice was up was all up
+2026-06-07 16:42:38 | 🎙️ INPUT [vosk][en]: chewing chewing chewing chewing chewing chewing game
+2026-06-07 16:42:57 | 🎙️ INPUT [vosk][en]: take his kiss going she's getting shot this getting shot is getting shot is getting shot is getting shot is getting shot
+2026-06-07 16:47:27 | 🎙️ INPUT [vosk][en]: are good or better hope are baffled looks like a negative and i you test and i you test inch and you test putting ally you test him on you test him
+2026-06-07 17:01:42 | 🎙️ INPUT [vosk][en]: now are i guess it's a nice
+2026-06-07 17:04:59 | 🎙️ INPUT [vosk][en]: let's see what is it is hands and in place
+2026-06-07 17:09:36 | 🎙️ INPUT [google][en]: take a screenshot
+2026-06-07 17:11:13 | 🎙️ INPUT [google][fa]: پلی موزیکش
+2026-06-07 19:15:56 | 🎙️ INPUT [google][en]: play music
+2026-06-07 19:18:56 | 🎙️ INPUT [google][en]: stop music
+2026-06-08 18:24:27 | INFO     | INPUT [vosk][en]: take a screenshot
+2026-06-08 18:24:28 | INFO     | OUTPUT [tts]: Screenshot saved: screenshots\screenshot_2026-06-08_18-24-27.png
+2026-06-08 18:24:43 | INFO     | OUTPUT [tts]: Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:02 | INFO     | INPUT [vosk][en]: play music
+2026-06-08 18:25:02 | INFO     | OUTPUT [tts]: Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:32 | INFO     | OUTPUT [tts]: Playing 002-Zamfir-EinsamerHirte
+2026-06-08 18:25:39 | INFO     | OUTPUT [tts]: CPU 35 percent. RAM 86 percent.
+2026-06-08 18:25:51 | INFO     | OUTPUT [tts]: Try: open chrome, close notepad, screenshot, search python, timer 5 minutes, play music, next music, pause music, battery, system status, lock system, type hello, press enter.
+2026-06-08 18:26:08 | INFO     | INPUT [vosk][en]: take a photo
+2026-06-08 18:26:08 | INFO     | OUTPUT [tts]: I did not understand: take a photo
+2026-06-08 18:26:24 | INFO     | INPUT [vosk][en]: the picture
+2026-06-08 18:26:24 | INFO     | OUTPUT [tts]: I did not understand: the picture
+2026-06-08 18:26:39 | INFO     | INPUT [vosk][en]: like system
+2026-06-08 18:26:39 | INFO     | OUTPUT [tts]: I did not understand: like system
+2026-06-08 18:26:52 | INFO     | INPUT [vosk][en]: lock system
+2026-06-08 18:26:52 | INFO     | OUTPUT [tts]: System locked.
+2026-06-08 18:30:34 | INFO     | OUTPUT [tts]: System locked.
+2026-06-08 18:30:39 | INFO     | OUTPUT [tts]: Battery is 100 percent and charging.
+2026-06-08 18:30:48 | INFO     | OUTPUT [tts]: CPU 26 percent. RAM 84 percent.
+2026-06-08 18:30:52 | INFO     | OUTPUT [tts]: Searching for openai.
+2026-06-08 18:31:10 | INFO     | INPUT [vosk][en]: search google dot com
+2026-06-08 18:31:11 | INFO     | OUTPUT [tts]: Searching for google dot com.
+2026-06-08 18:31:30 | INFO     | INPUT [vosk][en]: search a beautiful car blue
+2026-06-08 18:31:31 | INFO     | OUTPUT [tts]: Searching for a beautiful car blue.
+2026-06-08 18:50:47 | INFO     | OUTPUT [tts]: Pressed enter.
+2026-06-08 18:50:52 | INFO     | OUTPUT [tts]: Pressed enter.
+2026-06-08 18:50:55 | INFO     | OUTPUT [tts]: Pressed enter.
+2026-06-08 18:51:17 | INFO     | INPUT [vosk][en]: a se sont
+2026-06-08 18:51:17 | INFO     | OUTPUT [tts]: I did not understand: a se sont
+2026-06-08 18:51:30 | INFO     | INPUT [vosk][en]: hey as he sat
+2026-06-08 18:51:30 | INFO     | OUTPUT [tts]: I did not understand: hey as he sat
+2026-06-08 18:52:13 | INFO     | INPUT [vosk][en]: open koran
+2026-06-08 18:52:13 | INFO     | OUTPUT [tts]: Opening koran.
+2026-06-08 18:52:29 | INFO     | INPUT [vosk][en]: open chrome now
+2026-06-08 18:52:29 | INFO     | OUTPUT [tts]: Opening chrome now.
+2026-06-08 18:56:55 | INFO     | INPUT [vosk][en]: close for launcher
+2026-06-08 18:56:56 | INFO     | OUTPUT [tts]: I could not find for launcher.
+2026-06-08 18:57:12 | INFO     | INPUT [vosk][en]: close oprah g ekes
+2026-06-08 18:57:14 | INFO     | OUTPUT [tts]: I could not find oprah g ekes.
+2026-06-08 18:58:26 | INFO     | INPUT [vosk][en]: search for on voice as concerns
+2026-06-08 18:58:26 | INFO     | OUTPUT [tts]: Searching for for on voice as concerns.
+2026-06-08 18:58:41 | INFO     | INPUT [vosk][en]: search a restaurant
+2026-06-08 18:58:41 | INFO     | OUTPUT [tts]: Searching for a restaurant.
+2026-06-08 19:39:05 | INFO     | INPUT [google][en]: take
+2026-06-08 19:39:05 | INFO     | OUTPUT [tts]: I did not understand: take
+2026-06-08 19:39:15 | INFO     | INPUT [google][en]: take photo
+2026-06-08 19:39:25 | INFO     | INPUT [google][en]: take picture
+2026-06-08 19:39:31 | INFO     | INPUT [google][en]: take a screenshot
+2026-06-08 19:39:46 | INFO     | INPUT [google][en]: play music
+2026-06-08 19:39:57 | INFO     | INPUT [google][en]: next music
+2026-06-08 19:40:44 | INFO     | OUTPUT [tts]: Timer set for 1 minute.
+2026-06-08 19:40:54 | INFO     | INPUT [google][en]: hey assistant
+2026-06-08 19:40:54 | INFO     | OUTPUT [tts]: Yes?
+2026-06-08 19:41:14 | INFO     | INPUT [google][en]: stop music
+2026-06-08 19:41:24 | INFO     | INPUT [google][en]: take a photo
+2026-06-08 19:41:44 | INFO     | OUTPUT [tts]: Time is up.
+2026-06-08 19:41:46 | INFO     | INPUT [google][en]: ask you how to make a spaghett
+2026-06-08 19:41:46 | INFO     | OUTPUT [tts]: I did not understand: ask you how to make a spaghett
+2026-06-08 19:41:59 | INFO     | INPUT [google][en]: ask AI how to make a spaghetti
+2026-06-08 19:50:33 | INFO     | OUTPUT [tts]: CPU 35 percent. RAM 84 percent. CPU temperature unavailable. GPU temperature unavailable.
+2026-06-08 19:52:02 | INFO     | INPUT [google][en]: music
+2026-06-08 19:52:02 | INFO     | OUTPUT [tts]: I did not understand: music
+2026-06-08 19:52:16 | INFO     | INPUT [google][en]: stop music
+2026-06-08 20:53:30 | INFO     | OUTPUT [tts]: CPU 16 percent. RAM 64 percent. CPU temperature unavailable. GPU temperature unavailable.
+2026-06-08 21:33:06 | INFO     | OUTPUT [tts]: Pressed enter.
+2026-06-08 21:35:54 | INFO     | INPUT [google][en]: hey assistant
+2026-06-08 21:35:54 | INFO     | OUTPUT [tts]: Yes?
+2026-06-08 21:41:18 | INFO     | OUTPUT [tts]: Reminder: test
+2026-06-08 21:42:18 | INFO     | OUTPUT [tts]: Reminder: test2
+2026-06-09 22:51:14 | INFO     | OUTPUT [tts]: Try: open chrome, open vmware, screenshot, take photo, search python, ask AI question explain quantum computing, timer 5 minutes, play music, next music, pause music, start screen recording, pause screen recording, stop screen recording, battery, system status, lock system, type hello.
+2026-06-09 22:52:02 | INFO     | INPUT [google][en]: start the screen recording
+2026-06-09 23:12:32 | INFO     | INPUT [google][en]: start screen recording
+2026-06-11 18:04:42 | INFO     | INPUT [google][en]: take photo
+2026-06-11 18:06:17 | INFO     | INPUT [google][en]: play music
+2026-06-11 18:07:36 | INFO     | INPUT [google][en]: open oper
+2026-06-11 18:07:37 | INFO     | OUTPUT [tts]: Opening oper.
+2026-06-11 18:07:48 | INFO     | INPUT [google][en]: open Opera
+2026-06-11 18:07:49 | INFO     | OUTPUT [tts]: Opening opera.
+2026-06-11 18:08:08 | INFO     | INPUT [google][en]: photo
+2026-06-11 18:09:32 | INFO     | OUTPUT [tts]: Battery is 100 percent and charging.
+2026-06-11 18:09:39 | INFO     | OUTPUT [tts]: CPU 1 percent. RAM 75 percent. CPU temperature unavailable. GPU temperature 62 Celsius.
+2026-06-11 18:09:41 | INFO     | OUTPUT [tts]: CPU 2 percent. RAM 75 percent. CPU temperature unavailable. GPU temperature 63 Celsius.
+2026-06-11 18:10:15 | INFO     | INPUT [google][en]: ask Google
+2026-06-11 18:10:15 | INFO     | OUTPUT [tts]: I did not understand: ask Google
+2026-06-11 18:10:22 | INFO     | INPUT [google][en]: ask AI
+2026-06-11 18:10:22 | INFO     | OUTPUT [tts]: I did not understand: ask AI
+2026-06-11 19:08:21 | INFO     | INPUT [google][en]: play music
+2026-06-11 19:43:38 | INFO     | OUTPUT [tts]: Searching for openai.
+2026-06-12 19:28:37 | INFO     | OUTPUT [tts]: Battery is 82 percent and charging.
+2026-06-12 19:28:48 | INFO     | OUTPUT [tts]: System locked.
+2026-06-12 19:28:56 | INFO     | OUTPUT [tts]: CPU 0 percent. RAM 70 percent. CPU temperature unavailable. GPU temperature 61 Celsius.
+2026-06-12 19:30:13 | INFO     | INPUT [google][en]: take a photo
+2026-06-12 19:33:04 | INFO     | OUTPUT [tts]: Reminder: سلام
+2026-06-12 19:38:06 | INFO     | INPUT [google][en]: write hello armor
+2026-06-12 19:38:14 | INFO     | INPUT [google][en]: repeat hello armour
